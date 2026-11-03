@@ -5,7 +5,7 @@
     height = (0, 100)
     #origin = top-right
     origin = bottom-right
-    offset = (10, 20)
+    offset = (10, 50)
     scale = 0
     indicate_hidden = yes
     shrink = no
@@ -51,7 +51,7 @@
     mouse_right_click = close_all
 [experimental]
     per_monitor_dpi = false
-# IMPORTANT: colors have to be defined in quotation marks.
+# IMPORTANT colors have to be defined in quotation marks.
 [urgency_low] 
     background = "#11111100"
     foreground = "#888888"
